@@ -44,4 +44,3 @@ print(f"Model Training Complete. Accuracy on Test Set: {accuracy:.4f}")
 
 # Save the entire pipeline (Vectorizer + Model)
 joblib.dump(pipeline, 'fake_news_detector_model.pkl')
-print("\nModel saved as 'fake_news_detector_model.pkl'. Ready for deployment.")
